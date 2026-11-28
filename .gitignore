@@ -145,4 +145,3 @@ xcuserdata/
 # Package files
 package-lock.json
 yarn.lock
-config.bat
